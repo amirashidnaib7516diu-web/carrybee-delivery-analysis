@@ -2,10 +2,9 @@
 
 SQL and Power BI analysis of 700 CarryBee delivery orders that closed between 2 March and 21 April 2026.
 
-**Author:** Shaikh Rashid Naib, Daffodil International University
-**Course:** CSE438 Business Intelligence (Data Analyst Technical Assessment)
-**Tools:** MySQL 8.0, Power BI, Excel
-
+- **Author:** Shaikh Rashid Naib, Daffodil International University
+- **Course:** CSE438 Business Intelligence (Data Analyst Technical Assessment)
+- **Tools:** MySQL 8.0, Power BI, Excel
 ![Dashboard: outcomes](images/page1_outcomes.png)
 
 ## Main results
