@@ -1,0 +1,2 @@
+# Keep the CSV line endings (the SQL import expects Windows \r\n)
+*.csv -text

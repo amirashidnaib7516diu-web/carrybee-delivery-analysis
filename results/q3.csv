@@ -1,0 +1,86 @@
+customer_id,registered_city,delivery_city,mismatch_customers
+1001,Sylhet,"Bogura, Dhaka, Gazipur",85
+1002,Gazipur,"Barishal, Bogura, Dhaka, Rajshahi",85
+1004,Barishal,Mymensingh,85
+1005,Sylhet,Mymensingh,85
+1007,Gazipur,Dhaka,85
+1010,Chattogram,"Bogura, Dhaka",85
+1011,Bogura,"Feni, Khulna, Mymensingh, Sylhet",85
+1012,Bogura,Chattogram,85
+1014,Dhaka,Mymensingh,85
+1015,Dhaka,"Barishal, Feni, Mymensingh",85
+1016,Feni,"Barishal, Chattogram",85
+1018,Barishal,"Gazipur, Sylhet",85
+1019,Dhaka,"Khulna, Mymensingh",85
+1020,Khulna,"Feni, Narayanganj",85
+1021,Narayanganj,Chattogram,85
+1023,Dhaka,Mymensingh,85
+1027,Chattogram,"Mymensingh, Sylhet",85
+1028,Mymensingh,Dhaka,85
+1030,Sylhet,"Bogura, Chattogram, Cumilla, Dhaka, Feni, Khulna, Mymensingh, Narayanganj",85
+1033,Gazipur,Khulna,85
+1035,Khulna,Chattogram,85
+1036,Barishal,"Cumilla, Dhaka, Narayanganj, Sylhet",85
+1037,Bogura,Khulna,85
+1038,Chattogram,Barishal,85
+1039,Barishal,"Bogura, Chattogram, Cumilla, Dhaka, Gazipur, Mymensingh, Narayanganj, Rajshahi",85
+1044,Rajshahi,"Dhaka, Gazipur, Khulna",85
+1046,Dhaka,"Chattogram, Mymensingh, Sylhet",85
+1047,Cumilla,Rajshahi,85
+1049,Dhaka,"Chattogram, Gazipur, Rajshahi",85
+1050,Sylhet,Gazipur,85
+1056,Narayanganj,"Dhaka, Sylhet",85
+1058,Chattogram,"Dhaka, Gazipur",85
+1060,Dhaka,"Chattogram, Feni, Narayanganj",85
+1061,Rajshahi,Mymensingh,85
+1062,Sylhet,"Dhaka, Mymensingh",85
+1063,Dhaka,"Gazipur, Khulna, Narayanganj, Rajshahi, Sylhet",85
+1065,Feni,Cumilla,85
+1066,Chattogram,"Bogura, Cumilla, Gazipur, Mymensingh",85
+1068,Narayanganj,Rajshahi,85
+1070,Dhaka,Narayanganj,85
+1071,Sylhet,Khulna,85
+1074,Cumilla,"Chattogram, Mymensingh, Rajshahi",85
+1079,Dhaka,Cumilla,85
+1080,Sylhet,Rajshahi,85
+1081,Gazipur,"Feni, Narayanganj",85
+1087,Sylhet,"Cumilla, Dhaka, Feni, Narayanganj, Rajshahi",85
+1089,Cumilla,"Dhaka, Khulna",85
+1090,Gazipur,Dhaka,85
+1095,Dhaka,Feni,85
+1101,Sylhet,Dhaka,85
+1102,Rajshahi,Feni,85
+1103,Dhaka,"Chattogram, Khulna",85
+1107,Narayanganj,"Bogura, Dhaka",85
+1110,Chattogram,Bogura,85
+1112,Chattogram,Gazipur,85
+1115,Mymensingh,Feni,85
+1119,Sylhet,Mymensingh,85
+1120,Gazipur,Chattogram,85
+1124,Khulna,Gazipur,85
+1126,Bogura,Chattogram,85
+1130,Dhaka,Bogura,85
+1136,Sylhet,Bogura,85
+1138,Mymensingh,"Cumilla, Narayanganj",85
+1139,Cumilla,Sylhet,85
+1140,Dhaka,Chattogram,85
+1142,Cumilla,"Barishal, Dhaka, Rajshahi, Sylhet",85
+1143,Dhaka,Rajshahi,85
+1144,Khulna,"Barishal, Bogura, Cumilla, Dhaka",85
+1145,Dhaka,Chattogram,85
+1146,Dhaka,"Cumilla, Mymensingh",85
+1149,Barishal,Gazipur,85
+1150,Rajshahi,"Cumilla, Dhaka, Khulna, Sylhet",85
+1151,Narayanganj,"Cumilla, Gazipur",85
+1159,Sylhet,Dhaka,85
+1163,Rajshahi,Chattogram,85
+1165,Sylhet,"Dhaka, Feni",85
+1166,Dhaka,"Barishal, Chattogram, Narayanganj",85
+1168,Mymensingh,Gazipur,85
+1170,Rajshahi,"Chattogram, Dhaka",85
+1171,Khulna,"Dhaka, Sylhet",85
+1175,Dhaka,Sylhet,85
+1177,Chattogram,Gazipur,85
+1178,Sylhet,"Cumilla, Dhaka, Khulna",85
+1179,Gazipur,Sylhet,85
+1180,Gazipur,Chattogram,85
